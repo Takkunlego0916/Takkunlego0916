@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="Thanks for visiting Takkun profile">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65D8FF" stop-opacity=".18"/><stop offset="1" stop-color="#A99BFF" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#65D8FF"/><stop offset="1" stop-color="#A99BFF"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#2A3957" stroke-width="1" opacity=".48"/></pattern>
+</defs><rect width="1200" height="112" rx="20" fill="#0B1020"/><rect width="1200" height="112" rx="20" fill="url(#wash)"/><path d="M30 56H300M900 56H1170" stroke="#2A3957" stroke-width="2"/><circle cx="300" cy="56" r="4" fill="#65D8FF"/><circle cx="900" cy="56" r="4" fill="#A99BFF"/><text x="600" y="49" text-anchor="middle" fill="#F2F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="800">Thanks for stopping by.</text><text x="600" y="76" text-anchor="middle" fill="#A4B2CC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">MADE WITH CURIOSITY  ·  BUILT WITH CARE</text></svg>

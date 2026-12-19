@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="PremiumFly">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#087EBA" stop-opacity=".18"/><stop offset="1" stop-color="#6756D9" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#087EBA"/><stop offset="1" stop-color="#6756D9"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#D7E0EF" stroke-width="1" opacity=".48"/></pattern>
+</defs>
+<rect width="1200" height="220" rx="22" fill="#FFFFFF" stroke="#D7E0EF" stroke-width="2"/>
+<rect x="0" y="0" width="9" height="220" rx="4" fill="#6F9717"/>
+<circle cx="1080" cy="110" r="112" fill="#6F9717" opacity=".07"/>
+<circle cx="1080" cy="110" r="74" fill="none" stroke="#6F9717" stroke-width="2" opacity=".25"/>
+<circle cx="1080" cy="110" r="46" fill="none" stroke="#6F9717" stroke-width="2" opacity=".42"/>
+<text x="42" y="48" fill="#6F9717" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2">03  /  PLUGIN</text>
+<text x="42" y="103" fill="#172033" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800">PremiumFly</text>
+<text x="44" y="143" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">A Paper plugin that turns a double-jump into configurable survival flight.</text>
+<rect x="42" y="169" width="310" height="28" rx="14" fill="#6F9717" opacity=".13"/>
+<text x="56" y="188" fill="#6F9717" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="750" letter-spacing="1">PAPER  /  JAVA 21+</text>
+<g transform="translate(1040 72)" fill="none" stroke="#6F9717" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 0c-10 0-18 8-18 18 0 8 5 13 7 21 1 4 1 10 1 10h20s0-6 1-10c2-8 7-13 7-21C58 8 50 0 40 0z"/><path d="M40 49v9M31 58h18M40 15v17M32 24l8 8 8-8"/></g></svg>

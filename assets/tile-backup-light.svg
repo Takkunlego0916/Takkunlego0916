@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="BDS Auto Backup">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#087EBA" stop-opacity=".18"/><stop offset="1" stop-color="#6756D9" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#087EBA"/><stop offset="1" stop-color="#6756D9"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#D7E0EF" stroke-width="1" opacity=".48"/></pattern>
+</defs>
+<rect width="1200" height="220" rx="22" fill="#FFFFFF" stroke="#D7E0EF" stroke-width="2"/>
+<rect x="0" y="0" width="9" height="220" rx="4" fill="#087EBA"/>
+<circle cx="1080" cy="110" r="112" fill="#087EBA" opacity=".07"/>
+<circle cx="1080" cy="110" r="74" fill="none" stroke="#087EBA" stroke-width="2" opacity=".25"/>
+<circle cx="1080" cy="110" r="46" fill="none" stroke="#087EBA" stroke-width="2" opacity=".42"/>
+<text x="42" y="48" fill="#087EBA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2">05  /  UTILITY</text>
+<text x="42" y="103" fill="#172033" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800">BDS Auto Backup</text>
+<text x="44" y="143" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">A desktop utility for scheduled backups and restore of Bedrock servers.</text>
+<rect x="42" y="169" width="310" height="28" rx="14" fill="#087EBA" opacity=".13"/>
+<text x="56" y="188" fill="#087EBA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="750" letter-spacing="1">PYTHON  /  WINDOWS</text>
+<g transform="translate(1040 72)" fill="none" stroke="#087EBA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 2v36M25 24l15 15 15-15M8 47v10h64V47"/></g></svg>

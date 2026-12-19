@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Takkun developer profile banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#087EBA" stop-opacity=".18"/><stop offset="1" stop-color="#6756D9" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#087EBA"/><stop offset="1" stop-color="#6756D9"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#D7E0EF" stroke-width="1" opacity=".48"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="28" fill="#F5F7FC"/>
+<rect width="1200" height="360" rx="28" fill="url(#wash)"/>
+<rect x="0" y="0" width="1200" height="360" rx="28" fill="url(#grid)" opacity=".65"/>
+<circle cx="1080" cy="-10" r="230" fill="#087EBA" opacity=".07"/>
+<circle cx="1050" cy="360" r="190" fill="#6756D9" opacity=".09"/>
+<rect x="64" y="55" width="54" height="54" rx="16" fill="url(#accent)"/>
+<path d="M79 73h24v7h-8v23h-8V80h-8z" fill="#F5F7FC" opacity=".95"/>
+<text x="138" y="78" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">SOFTWARE DEVELOPER  /  CREATOR</text>
+<text x="62" y="190" fill="#172033" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-3">TAKKUN</text>
+<rect x="66" y="214" width="74" height="5" rx="3" fill="url(#accent)"/>
+<text x="64" y="264" fill="#172033" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="650">Building useful things, one project at a time.</text>
+<text x="66" y="306" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1.1">GAMES  ·  AI TOOLS  ·  DESKTOP APPS  ·  SERVER UTILITIES</text>
+<g transform="translate(830 68)">
+  <rect x="0" y="0" width="292" height="225" rx="22" fill="#FFFFFF" stroke="#D7E0EF" stroke-width="2"/>
+  <path d="M0 54H292" stroke="#D7E0EF" stroke-width="2"/>
+  <circle cx="26" cy="27" r="5" fill="#C66B16"/><circle cx="45" cy="27" r="5" fill="#6F9717"/><circle cx="64" cy="27" r="5" fill="#087EBA"/>
+  <text x="24" y="91" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">const</text>
+  <text x="78" y="91" fill="#6756D9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">developer</text>
+  <text x="162" y="91" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">= {</text>
+  <text x="40" y="124" fill="#087EBA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">build:</text>
+  <text x="98" y="124" fill="#172033" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">"ideas"</text>
+  <text x="40" y="157" fill="#087EBA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">learn:</text>
+  <text x="98" y="157" fill="#172033" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">"always"</text>
+  <text x="24" y="190" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">&#125;</text>
+  <circle cx="257" cy="186" r="7" fill="#6F9717" opacity=".9"/>
+</g>
+<text x="1137" y="330" text-anchor="end" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">T / 0916</text>
+</svg>

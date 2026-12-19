@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Tools and technologies">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65D8FF" stop-opacity=".18"/><stop offset="1" stop-color="#A99BFF" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#65D8FF"/><stop offset="1" stop-color="#A99BFF"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#2A3957" stroke-width="1" opacity=".48"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="#111A2D" stroke="#2A3957" stroke-width="2"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="40" y="55" fill="#65D8FF" font-size="14" font-weight="800" letter-spacing="2">LANGUAGES</text>
+<text x="40" y="89" fill="#F2F6FF" font-size="20" font-weight="700">JavaScript  ·  TypeScript  ·  Python  ·  Java  ·  C#  ·  GDScript</text>
+<path d="M40 116H1160" stroke="#2A3957" stroke-width="2"/>
+<text x="40" y="157" fill="#A99BFF" font-size="14" font-weight="800" letter-spacing="2">APPLICATION &amp; GAME DEVELOPMENT</text>
+<text x="40" y="191" fill="#F2F6FF" font-size="20" font-weight="700">Electron  ·  Godot  ·  .NET / WPF  ·  HTML / CSS</text>
+<path d="M40 218H1160" stroke="#2A3957" stroke-width="2"/>
+<text x="40" y="258" fill="#C6F36B" font-size="14" font-weight="800" letter-spacing="2">PLATFORMS &amp; TOOLS</text>
+<text x="300" y="258" fill="#F2F6FF" font-size="18" font-weight="650">Paper Plugins  ·  Minecraft Bedrock Script API  ·  GitHub Pages  ·  Git</text>
+</g></svg>
